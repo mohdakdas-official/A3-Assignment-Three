@@ -10,16 +10,248 @@ body {
   height: 100%;
 }
 
-.hero {
-  height: 550px;
-  position: relative;
-  background: url("background.webp") center/cover;
+html {
+  scroll-behavior: smooth;
 }
 
-.hero-curve {
-  position: absolute;
-  bottom: -1px;
-  left: 0;
+body {
+  font-family: "Montserrat", sans-serif;
+  background: black;
+}
+
+.main {
   width: 100%;
-  height: 100px;
+  position: relative;
+}
+
+header {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 999;
+
+  .navbar {
+    max-width: 1200px;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    color: white;
+
+    h1 {
+      font-size: 1.5em;
+    }
+
+    .navmenu {
+      display: flex;
+      align-items: center;
+      gap: 20px;
+      list-style: none;
+      font-weight: 500;
+
+      li {
+        padding: 30px 0;
+        cursor: pointer;
+      }
+    }
+
+    .nav-socials {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+
+      i {
+        background: white;
+        padding: 5px;
+        border-radius: 10px;
+        font-size: 1.7em;
+        color: #eabaaa;
+        cursor: pointer;
+      }
+    }
+  }
+}
+
+.section-hero {
+  width: 100%;
+  height: 100vh;
+  position: relative;
+  overflow: hidden;
+
+  .bg-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+    filter: blur(5px);
+  }
+
+  .center-text {
+    position: absolute;
+    top: 43%;
+    left: 30%;
+    z-index: 999;
+    color: white;
+    display: flex;
+    flex-direction: column;
+
+    .text-before-main-text {
+      font-size: 1.2em;
+      align-self: flex-start;
+    }
+    h1 {
+      font-family: "Josefin Sans", sans-serif;
+      font-size: 7em;
+      margin-top: 10px;
+    }
+
+    .text-after-main-text {
+      font-size: 1.2em;
+      align-self: flex-end;
+    }
+  }
+  .char-img {
+    position: absolute;
+    top: 0;
+    left: 22%;
+    z-index: 1000;
+  }
+
+  .mint-now-btn {
+    position: absolute;
+    top: 78%;
+    left: 48%;
+    z-index: 1001;
+
+    font-size: 1.5em;
+    padding: 15px 50px;
+    border-radius: 5px;
+    outline: none;
+    border: none;
+    background-color: #f5d16e;
+  }
+}
+.vision-section {
+  position: relative;
+  min-height: 350px;
+  padding: 110px 8% 45px;
+  background: #2c2631;
+  border-radius: 0 0 0 0;
+
+  .details-curve {
+    width: 100%;
+    height: 400px;
+    background-color: #2c2631;
+    position: absolute;
+    top: -45%;
+    left: 0;
+    z-index: 1111;
+
+    clip-path: polygon(
+      0% 20%,
+      5% 23%,
+      10% 26%,
+      15% 29%,
+      20% 32%,
+      25% 34%,
+      30% 36%,
+      35% 38%,
+      40% 39%,
+      45% 40%,
+      50% 40%,
+      55% 40%,
+      60% 39%,
+      65% 38%,
+      70% 36%,
+      75% 34%,
+      80% 32%,
+      85% 29%,
+      90% 26%,
+      95% 23%,
+      100% 20%,
+      100% 54%,
+      0% 54%
+    );
+  }
+
+  .vision-section::before {
+    content: "";
+    position: absolute;
+    top: -75px;
+    left: -10%;
+    width: 120%;
+    height: 110px;
+    background: #302b35;
+    border-radius: 0 0 50% 50%;
+  }
+
+  .vision-content {
+    position: relative;
+    max-width: 900px;
+    margin: 0 auto;
+  }
+
+  .vision-title {
+    text-align: center;
+    font-size: 1.5em;
+    color: white;
+    font-weight: 700;
+    letter-spacing: 2px;
+    margin-bottom: 20px;
+  }
+
+  .divider {
+    position: relative;
+    width: 100%;
+    height: 2px;
+    background: #d8b995;
+    margin-bottom: 28px;
+  }
+
+  .divider::before,
+  .divider::after {
+    content: "";
+    position: absolute;
+    top: -2px;
+    width: 5px;
+    height: 5px;
+    background: #e4c39e;
+    transform: rotate(45deg);
+  }
+
+  .divider::before {
+    left: 0;
+  }
+
+  .divider::after {
+    right: 0;
+  }
+
+  .divider span {
+    position: absolute;
+    left: 50%;
+    top: -5px;
+    width: 10px;
+    height: 10px;
+    background: #e4c39e;
+    border: 1px solid #302b35;
+    transform: translateX(-50%) rotate(45deg);
+  }
+
+  .vision-text {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 65px;
+  }
+
+  .vision-text p {
+    color: #e1dce4;
+    font-size: 1.1em;
+    line-height: 1.6;
+    font-weight: 400;
+  }
 }
